@@ -1,0 +1,11 @@
+# Publica só o site. Fontes, renders brutos, arte do cliente e blends ficam fora.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/versao.txt
+!/img/
+!/quadros/
+!/arquivos/
+.DS_Store

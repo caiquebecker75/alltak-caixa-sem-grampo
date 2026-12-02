@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Caixa Alltak sem grampo</title>
+<meta name="description" content="ALL38: sete caminhos para fechar a caixa do rolo Alltak sem grampo e sem deixar abrir. Trava Arpão e mais seis ideias, com faca, renders e comparativo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE proposta técnica da 75 LAB para a Alltak, para o time decidir
+   IDEA a ficha técnica impressa na própria caixa: preto Alltak, azul da marca, kraft do papelão
+   COLOUR preto #1d1c1c, azul Alltak #3d7bc4, kraft #b08456, branco
+   TYPE Barlow Condensed 800 + Barlow */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141313);--ink:light-dark(#1d1c1c,#ecebea);--mute:light-dark(#5d5a57,#a8a4a0);--line:light-dark(#e3e0dc,#2e2c2b);--card:light-dark(#f6f4f1,#1d1c1b);--blue:#3d7bc4;--blue2:light-dark(#2c63a6,#7fb0ea);--kraft:#b08456;--dark:#1d1c1c;--red:light-dark(#c0392b,#ef7b6c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+p{margin:.5em 0}
+a{color:var(--blue2)}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--dark);color:#f2f1ef;padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px));padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,48px);align-items:end}
+.hero h1{font-size:clamp(44px,6.4vw,84px);font-weight:800}
+.hero h1 b{color:var(--blue);font-weight:800}
+.lead{font-size:clamp(17px,1.6vw,20px);color:#d6d3cf;max-width:34em}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#3a3837;border:1px solid #3a3837;border-radius:10px;overflow:hidden;margin:22px 0 clamp(24px,4vw,56px)}
+.facts div{background:#232221;padding:12px 14px}
+.facts strong{display:block;font:800 28px/1 "Barlow Condensed",sans-serif;color:#fff}
+.facts span{font-size:14px;color:#bdb9b4}
+.heroimg img{display:block;width:100%;border-radius:14px 14px 0 0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.toc a{color:#f2f1ef;text-decoration:none;border:1px solid #4a4746;border-radius:99px;padding:6px 12px;font-size:14px}
+.toc a:hover{border-color:var(--blue)}
+.kicker{color:var(--blue);font-weight:600;font-size:15px;margin-bottom:8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.grid2.wide{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+figure{margin:0}
+figure img{display:block;width:100%;border-radius:12px;background:#e9e6e1}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.section-head p{max-width:44em;color:var(--mute);margin:8px 0 0}
+/* montagem por arraste */
+.scrub{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.scrub .tela{position:relative;aspect-ratio:16/9;background:#ebe8e3}
+.scrub .tela img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.scrub .etapa{position:absolute;left:14px;top:14px;background:rgba(29,28,28,.86);color:#fff;border-radius:8px;padding:8px 12px;font:700 clamp(16px,2vw,22px)/1.1 "Barlow Condensed",sans-serif;max-width:calc(100% - 28px)}
+.scrub .etapa small{display:block;font:500 14px/1.3 Barlow,sans-serif;color:#d6d3cf;margin-top:3px}
+.scrub .ctl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 16px}
+.scrub button{font:600 15px Barlow,sans-serif;min-height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.scrub button:hover{border-color:var(--blue)}
+.scrub input[type=range]{width:100%;accent-color:var(--blue);height:44px;cursor:grab}
+.scrub .marcas{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);padding:0 16px 12px;gap:6px}
+.scrub .marcas span{flex:1;text-align:center;cursor:pointer}
+.scrub .marcas span.on{color:var(--blue2);font-weight:600}
+.scrub .carga{position:absolute;right:14px;bottom:12px;font-size:13px;color:#5d5a57;background:rgba(255,255,255,.8);border-radius:6px;padding:2px 8px}
+.diag{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.diag svg{display:block;width:100%;height:auto}
+.legend{display:grid;gap:8px;margin-top:12px;font-size:15px}
+.legend div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start}
+.num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;font:700 14px Barlow,sans-serif}
+.faca{background:#fff;border-radius:12px;border:1px solid var(--line);padding:8px;overflow-x:auto}
+.faca img{display:block;min-width:720px;width:100%}
+.keys{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin-top:10px}
+.keys i{display:inline-block;width:22px;height:0;border-top:2px solid;vertical-align:middle;margin-right:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:20px}
+.check{border-top:3px solid var(--blue);background:var(--card);border-radius:0 0 10px 10px;padding:14px}
+.check strong{display:block;font:800 34px/1 "Barlow Condensed",sans-serif}
+.check span{display:block;font-size:14px;color:var(--mute);margin-top:6px}
+.warn{border-left:4px solid var(--kraft);background:var(--card);padding:12px 16px;border-radius:0 10px 10px 0;margin-top:18px}
+ol.plan{padding-left:1.2em;margin:.5em 0}
+ol.plan li{margin:.35em 0}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:10px;margin-top:16px}
+.files a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);background:var(--card)}
+.files a:hover{border-color:var(--blue)}
+.files small{display:block;color:var(--mute);font-size:13px}
+.alt{background:var(--card)}
+.alt .diag,.alt .scrub{background:var(--bg)}
+/* ideias */
+.ideia{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3vw,40px);align-items:start;padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.ideia:first-of-type{border-top:0}
+.ideia .tag{display:inline-block;font:800 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.04em;background:var(--dark);color:#fff;border-radius:6px;padding:6px 9px;margin-bottom:10px}
+.ideia h3{font-size:clamp(28px,3.2vw,38px);font-weight:800}
+.ideia .uma{font-size:18px;margin:.4em 0 .8em}
+.vista{position:relative}
+.vista .abas{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.vista .abas button{font:600 14px Barlow,sans-serif;min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.vista .abas button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.vista img{aspect-ratio:16/9;object-fit:cover}
+.ficha{display:grid;gap:8px;font-size:15px;margin-top:8px}
+.ficha div{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:10px;border-bottom:1px solid var(--line);padding-bottom:7px}
+.ficha b{color:var(--mute);font-weight:600;font-size:14px}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;font-size:15px}
+.pc ul{margin:.3em 0 0;padding-left:1.1em}
+.pc h4{margin:0;font:700 16px Barlow,sans-serif}
+.pc .mais h4{color:var(--blue2)}
+.pc .menos h4{color:var(--red)}
+.mini-faca{display:block;margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px}
+.mini-faca img{display:block;width:100%;border-radius:0}
+/* matriz */
+.mat td.s{white-space:nowrap;font-variant-numeric:tabular-nums}
+.dots{letter-spacing:2px;color:var(--blue);font-size:14px}
+.dots i{font-style:normal;color:var(--line)}
+tr.pick td{background:color-mix(in srgb,var(--blue) 10%,transparent)}
+.reco{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:14px;margin-top:18px}
+.reco div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.reco strong{display:block;font:800 13px/1 Barlow,sans-serif;letter-spacing:.08em;color:var(--blue2);margin-bottom:6px}
+.reco h3{font-size:24px}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:860px){.hero .wrap,.grid2,.grid2.wide,.ideia{grid-template-columns:minmax(0,1fr)}.heroimg{order:2}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px}.facts strong{font-size:24px}.pc{grid-template-columns:1fr}.ficha div{grid-template-columns:1fr;gap:2px}.scrub .marcas{display:none}.scrub .ctl{gap:8px;padding:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">ALL38 · Caixa 2026 · proposta 75 LAB · R00</div>
+      <h1>Caixa Alltak <b>sem grampo</b></h1>
+      <p class="lead">Sete caminhos para fechar a caixa do rolo de 20 kg sem grampo e sem deixar abrir depois de fechada. A Trava Arpão, que já está detalhada, e mais seis ideias com mecanismos diferentes, cada uma com faca, imagem e conta.</p>
+      <div class="facts">
+        <div><strong>7 opções</strong><span>todas sem grampo e com prova de abertura</span></div>
+        <div><strong>2 já servem</strong><span>na caixa atual, sem faca nova</span></div>
+        <div><strong>20 kg · pilha 9</strong><span>conferido em cada uma</span></div>
+        <div><strong>R$ 0,50 a 5,50</strong><span>a mais por caixa, conforme a opção</span></div>
+      </div>
+      <nav class="toc" aria-label="Seções"><a href="#monte">Monte a caixa</a><a href="#arpao">Trava Arpão</a><a href="#ideias">6 ideias novas</a><a href="#comparar">Comparativo</a><a href="#arquivos">Arquivos</a></nav>
+    </div>
+    <figure class="heroimg"><img src="img/02_ponta_fechada.jpg" alt="Ponta da caixa Trava Arpão fechada, com a tampa externa, o zíper azul e os dois arpões de lacre no topo"></figure>
+  </div>
+</header>
+
+<section class="band" id="monte">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Trava Arpão · na expedição</div>
+      <h2>Arraste a barra e veja a caixa se montar</h2>
+      <p>Corpo, medidas e arte lateral iguais à caixa atual. Só as pontas mudam. Arraste a barra, use as setas do teclado ou aperte o play.</p>
+    </div>
+    <figure class="foto"><img src="img/08_passo6_travada.jpg" alt="Ponta travada. A montagem quadro a quadro entra nesta barra assim que terminar de renderizar." loading="lazy" style="width:100%;border-radius:12px"><figcaption>Ponta travada. A montagem quadro a quadro entra nesta barra assim que terminar de renderizar.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band alt" id="arpao">
+  <div class="wrap grid2 wide">
+    <div>
+      <div class="kicker">Trava Arpão · o segredo</div>
+      <h2>Por que não abre depois de fechada</h2>
+      <div class="diag" style="margin-top:18px">
+        <svg viewBox="0 0 760 360" role="img" aria-label="Corte da ponta mostrando o arpão atravessando o rasgo do topo e as orelhas presas por dentro">
+          <defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#b08456" stroke-width="2"/></pattern></defs>
+          <text x="20" y="28" font-size="17" font-weight="600" fill="currentColor">Corte lateral da ponta</text>
+          <rect x="20" y="96" width="300" height="16" fill="url(#h)" stroke="#8a6440"/>
+          <rect x="246" y="96" width="14" height="16" fill="var(--bg)" stroke="none"/>
+          <text x="40" y="88" font-size="14" fill="currentColor">topo da caixa (P1)</text>
+          <rect x="324" y="96" width="12" height="240" fill="#8d8a86"/>
+          <rect x="338" y="96" width="12" height="240" fill="#55524f"/>
+          <rect x="352" y="84" width="12" height="252" fill="#2b2a2a"/>
+          <rect x="356" y="120" width="8" height="26" fill="#3d7bc4"/>
+          <path d="M364 84 L364 72 L253 72 L253 84 Z" fill="#3d7bc4"/>
+          <path d="M247 72 h12 v58 l-6 10 l-6 -10 z" fill="#3d7bc4"/>
+          <ellipse cx="160" cy="260" rx="135" ry="70" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="5 5"/>
+          <text x="110" y="265" font-size="14" fill="currentColor" opacity=".7">rolo (6 mm de folga)</text>
+          <g font-size="14" font-weight="700" fill="#fff">
+            <circle cx="300" cy="58" r="12" fill="#3d7bc4"/><text x="300" y="63" text-anchor="middle">1</text>
+            <circle cx="222" cy="128" r="12" fill="#3d7bc4"/><text x="222" y="133" text-anchor="middle">2</text>
+            <circle cx="392" cy="134" r="12" fill="#3d7bc4"/><text x="392" y="139" text-anchor="middle">3</text>
+            <circle cx="392" cy="300" r="12" fill="#3d7bc4"/><text x="392" y="305" text-anchor="middle">4</text>
+          </g>
+          <line x1="380" y1="300" x2="356" y2="300" stroke="currentColor" stroke-opacity=".5"/>
+          <text x="460" y="28" font-size="17" font-weight="600" fill="currentColor">Arpão visto de frente</text>
+          <rect x="460" y="96" width="280" height="16" fill="url(#h)" stroke="#8a6440"/>
+          <rect x="561" y="96" width="78" height="16" fill="var(--bg)"/>
+          <text x="600" y="88" font-size="13" text-anchor="middle" fill="currentColor">rasgo 26 mm</text>
+          <path d="M564 60 h72 v76 l15 0 l-15 48 l0 10 l-9 18 h-54 l-9 -18 l0 -10 l-15 -48 l15 0 z" fill="#3d7bc4" opacity=".95"/>
+          <line x1="564" y1="136" x2="564" y2="184" stroke="#fff" stroke-dasharray="4 3"/>
+          <line x1="636" y1="136" x2="636" y2="184" stroke="#fff" stroke-dasharray="4 3"/>
+          <path d="M549 132 l-14 -14" stroke="var(--red)" stroke-width="3"/>
+          <path d="M651 132 l14 -14" stroke="var(--red)" stroke-width="3"/>
+          <text x="600" y="232" font-size="13" text-anchor="middle" fill="currentColor">orelhas 34 mm, maiores que o rasgo</text>
+          <text x="600" y="252" font-size="13" text-anchor="middle" fill="currentColor">vinco na base: dobram para entrar,</text>
+          <text x="600" y="272" font-size="13" text-anchor="middle" fill="currentColor">abrem por dentro e não voltam</text>
+        </svg>
+        <div class="legend">
+          <div><span class="num">1</span><span><b>Ponte de lacre.</b> Parte da tampa externa que deita sobre o topo. Fica à vista e não tem por onde puxar.</span></div>
+          <div><span class="num">2</span><span><b>Arpão.</b> Atravessa o rasgo do topo e as orelhas se abrem por dentro, onde ninguém alcança com o rolo lá dentro.</span></div>
+          <div><span class="num">3</span><span><b>Zíper.</b> Faixa de picote na tampa externa. Rasgou, não fecha de novo igual: é a prova de abertura.</span></div>
+          <div><span class="num">4</span><span><b>Três camadas</b>: abas de pó, painel interno e tampa externa.</span></div>
+        </div>
+      </div>
+    </div>
+    <figure style="align-self:stretch"><img src="img/09_raio_x_trava.jpg" alt="Raio X do topo mostrando os arpões presos por dentro" style="height:100%;object-fit:cover"><figcaption>Raio X: o topo transparente mostra os dois arpões presos por dentro, perto dos cantos, longe do filme.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Trava Arpão · no cliente</div>
+      <h2>Abre com a mão, sem estilete</h2>
+      <p>O cliente puxa a aba "PUXE AQUI" e o zíper corre pela largura da ponta. A tampa desce como ponte levadiça, o painel interno sobe e o rolo sai. A faixa com os arpões fica presa no topo: quem recebe vê na hora se a caixa já foi aberta.</p>
+    </div>
+    <figure class="foto"><img src="img/10_abertura_ziper.jpg" alt="Abertura pelo zíper. A animação quadro a quadro entra nesta barra assim que terminar de renderizar." loading="lazy" style="width:100%;border-radius:12px"><figcaption>Abertura pelo zíper. A animação quadro a quadro entra nesta barra assim que terminar de renderizar.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Trava Arpão · para o fornecedor</div>
+      <h2>A faca: 1955 × 666 mm</h2>
+      <p>Corpo igual ao atual (1535 × 158/159/159/155 + cola 35). As abas de 82 viram abas de pó de 76, painel interno de 154 e tampa externa de 166 + ponte 26 + arpão 18. Junta de fábrica colada, não grampeada.</p>
+    </div>
+    <div class="faca" style="margin-top:18px"><img src="img/faca.svg" alt="Faca planificada da caixa Trava Arpão com cotas"></div>
+    <div class="keys"><span><i style="color:#E4002B"></i>Corte</span><span><i style="color:#0057B8;border-top-style:dashed"></i>Vinco</span><span><i style="color:#009A44;border-top-style:dashed"></i>Picote zíper (6 corte / 2 ponte)</span><span>Espessura considerada: 5 mm (BC), confirmar no lote</span></div>
+    <div class="grid2 wide" style="margin-top:28px">
+      <div>
+        <h3>20 kg e pilha de 9</h3>
+        <div class="checks">
+          <div class="check"><strong>× 12</strong><span>Margem da ponta segurando o rolo (196 N) só pelos dois vincos.</span></div>
+          <div class="check"><strong>6 mm</strong><span>Folga entre o arpão e um rolo de Ø150.</span></div>
+          <div class="check"><strong>1,66 kN</strong><span>Carga na caixa de baixo com 8 caixas em cima (169 kg).</span></div>
+          <div class="check"><strong>0 cortes</strong><span>nas paredes laterais. Os rasgos ficam no topo.</span></div>
+        </div>
+        <div class="warn"><b>Achado na arte atual:</b> o pictograma de empilhamento impresso diz <b>6</b>, e a operação empilha 9. Corrigir na próxima arte ou validar 9 no ensaio. Vale para todas as opções.</div>
+      </div>
+      <figure><img src="img/11_pilha_9.jpg" alt="Pilha de caixas com 9 fileiras sobre palete"><figcaption>Pilha de 9 fileiras: as pontes de lacre ficam rentes ao topo.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ideias">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Mais seis caminhos</div>
+      <h2>6 ideias novas, cada uma com um mecanismo diferente</h2>
+      <p>As cinco primeiras mantêm o corpo da caixa atual e mudam o jeito de fechar a ponta: adesivo de fábrica, fita gomada, tampão injetado, filme termoencolhível e lacre numerado. Duas delas funcionam com a caixa de hoje, sem faca nova. A sexta muda a caixa inteira: é a Celebration Box, uma caixa de presente que a 75 LAB desenvolveu, esticada para o rolo, com tampa articulada e berço.</p>
+    </div>
+    <article class="ideia" id="i1">
+      <figure class="vista">
+        <img src="img/ideias/i1_autoadesivo_a.jpg" alt="Ponta fechada: tampa externa inteira, etiqueta e zíper embaixo." loading="lazy">
+        <div class="abas" role="group" aria-label="Vistas"><button aria-pressed="true" data-src="img/ideias/i1_autoadesivo_a.jpg" data-alt="Ponta fechada: tampa externa inteira, etiqueta e zíper embaixo.">Fechada</button><button aria-pressed="false" data-src="img/ideias/i1_autoadesivo_b.jpg" data-alt="Antes de colar: a faixa de adesivo no verso da tampa e o liner sendo retirado.">Como funciona</button></div>
+        <figcaption>Ponta fechada: tampa externa inteira, etiqueta e zíper embaixo.</figcaption>
+        <a class="mini-faca" href="arquivos/ideias/ALL38-CX-I1-AUTOADESIVO-R00-faca-1x1.pdf" title="Abrir a faca em PDF 1:1"><img src="img/ideias/ALL38-CX-I1-AUTOADESIVO.svg" alt="Faca planificada da ideia Autoadesivo de fábrica" loading="lazy"></a>
+      </figure>
+      <div>
+        <span class="tag">I1</span>
+        <h3>Autoadesivo de fábrica</h3>
+        <p class="uma">A tampa externa já vem do fornecedor com uma faixa de adesivo permanente protegida por liner. Na expedição é só tirar o liner e apertar.</p>
+        <div class="ficha">
+          <div><b>Como fecha</b><span>Abas de pó, painel interno (154) e tampa externa (156). Tira o liner e aperta a tampa contra o painel interno.</span></div>
+          <div><b>Como abre</b><span>Puxa o zíper perto do fundo. A tampa se solta embaixo e sobe junto com o painel interno, presa nele.</span></div>
+          <div><b>Por que não abre</b><span>Adesivo permanente de borracha (hot melt) arranca a fibra do papelão se alguém tentar descolar. Não tem como recolar sem marca.</span></div>
+          <div><b>A mais por caixa</b><span>R$ 0,70 a 1,10 (papelão +8,7% e 2 faixas de adesivo)</span></div>
+          <div><b>Investimento</b><span>Faca nova. O fornecedor aplica a fita na coladeira (ou à mão na fábrica).</span></div>
+          <div><b>Prazo</b><span>4 a 6 semanas</span></div>
+          <div><b>Chapa</b><span>1847 × 666 mm (1,230 m², +8,7%)</span></div>
+        </div>
+        <div class="pc"><div class="mais"><h4>A favor</h4><ul><li>Expedição sem insumo e sem equipamento</li><li>Visual limpo: a ponta inteira vira área de etiqueta</li><li>Mesmo zíper da Trava Arpão, abre com a mão</li></ul></div><div class="menos"><h4>Contra</h4><ul><li>Adesivo perde força com poeira e frio; tem validade de estoque</li><li>Liner vira lixo na expedição</li><li>Depende do fornecedor aplicar a fita</li></ul></div></div>
+      </div>
+    </article>
+    <article class="ideia" id="i2">
+      <figure class="vista">
+        <img src="img/ideias/i2_fita_gomada_a.jpg" alt="Ponta fechada com a fita em C: topo, ponta e fundo." loading="lazy">
+        <div class="abas" role="group" aria-label="Vistas"><button aria-pressed="true" data-src="img/ideias/i2_fita_gomada_a.jpg" data-alt="Ponta fechada com a fita em C: topo, ponta e fundo.">Fechada</button><button aria-pressed="false" data-src="img/ideias/i2_fita_gomada_b.jpg" data-alt="Vista de cima: a fita passa pelo topo e o rolo de fita impresso ao lado.">Como funciona</button></div>
+        <figcaption>Ponta fechada com a fita em C: topo, ponta e fundo.</figcaption>
+        <a class="mini-faca" href="arquivos/ideias/ALL38-CX-I2-FITA-GOMADA-R00-faca-1x1.pdf" title="Abrir a faca em PDF 1:1"><img src="img/ideias/ALL38-CX-I2-FITA-GOMADA.svg" alt="Faca planificada da ideia Fita gomada armada personalizada" loading="lazy"></a>
+      </figure>
+      <div>
+        <span class="tag">I2</span>
+        <h3>Fita gomada armada personalizada</h3>
+        <p class="uma">Mantém a caixa e a faca de hoje. O grampo sai e entra uma fita de papel com fio de reforço e cola ativada por água, impressa com a marca.</p>
+        <div class="ficha">
+          <div><b>Como fecha</b><span>Fecha as quatro abas de 82 como hoje. O dispensador molha e corta a fita, que é passada em C sobre a emenda das abas.</span></div>
+          <div><b>Como abre</b><span>Com abridor de lâmina embutida (sem lâmina exposta) correndo na emenda das abas. A fita não descola.</span></div>
+          <div><b>Por que não abre</b><span>A cola de amido penetra nas fibras: arrancar a fita arranca a capa do papelão. A impressão Alltak impede trocar por fita comum.</span></div>
+          <div><b>A mais por caixa</b><span>R$ 0,55 a 0,85 (0,92 m de fita por caixa)</span></div>
+          <div><b>Investimento</b><span>Dispensador manual com água: R$ 1,5 a 3 mil por posto (elétrico: R$ 6 a 10 mil).</span></div>
+          <div><b>Prazo</b><span>1 a 3 semanas (impressão da fita)</span></div>
+          <div><b>Chapa</b><span>1699 × 666 mm, igual à de hoje</span></div>
+        </div>
+        <div class="pc"><div class="mais"><h4>A favor</h4><ul><li>Começa já, com o estoque de caixas atual</li><li>Padrão de mercado para caixa pesada e lacre</li><li>Fita impressa é lacre e propaganda</li></ul></div><div class="menos"><h4>Contra</h4><ul><li>Abrir ainda pede ferramenta (com lâmina protegida)</li><li>Insumo e equipamento por posto de expedição</li><li>Fita molhada exige um segundo de pressão</li></ul></div></div>
+      </div>
+    </article>
+    <article class="ideia" id="i3">
+      <figure class="vista">
+        <img src="img/ideias/i3_tampoes_a.jpg" alt="Ponta fechada com o tampão azul em PP reciclado. O anel zíper fica na faixa azul do corpo." loading="lazy">
+        <div class="abas" role="group" aria-label="Vistas"><button aria-pressed="true" data-src="img/ideias/i3_tampoes_a.jpg" data-alt="Ponta fechada com o tampão azul em PP reciclado. O anel zíper fica na faixa azul do corpo.">Fechada</button><button aria-pressed="false" data-src="img/ideias/i3_tampoes_b.jpg" data-alt="Aberta: o anel foi puxado, a ponta sai com o tampão e o rolo aparece suspenso no eixo.">Como funciona</button></div>
+        <figcaption>Ponta fechada com o tampão azul em PP reciclado. O anel zíper fica na faixa azul do corpo.</figcaption>
+        <a class="mini-faca" href="arquivos/ideias/ALL38-CX-I3-TAMPOES-R00-faca-1x1.pdf" title="Abrir a faca em PDF 1:1"><img src="img/ideias/ALL38-CX-I3-TAMPOES.svg" alt="Faca planificada da ideia Tampões de núcleo" loading="lazy"></a>
+      </figure>
+      <div>
+        <span class="tag">I3</span>
+        <h3>Tampões de núcleo</h3>
+        <p class="uma">O tubo perde as abas. Cada ponta recebe um tampão injetado que encaixa por fora e tem um eixo que entra no tubete do rolo: o rolo viaja suspenso, sem encostar no papelão.</p>
+        <div class="ficha">
+          <div><b>Como fecha</b><span>Encaixa um tampão, coloca o rolo, encaixa o outro e bate com a mão. São 2 gestos por ponta.</span></div>
+          <div><b>Como abre</b><span>Puxa o anel zíper a 120 mm da ponta. A ponta do tubo sai junto com o tampão e o rolo fica à mostra.</span></div>
+          <div><b>Por que não abre</b><span>Garras internas na saia do tampão mordem a capa do papelão. Puxar o tampão arranca a capa; o único jeito limpo é pelo anel.</span></div>
+          <div><b>A mais por caixa</b><span>R$ 3,00 a 5,50 (2 tampões; o tubo economiza 9,7% de papelão)</span></div>
+          <div><b>Investimento</b><span>Molde de injeção: R$ 40 a 80 mil (polpa moldada: R$ 15 a 30 mil, peça a R$ 1,00 a 1,80).</span></div>
+          <div><b>Prazo</b><span>8 a 12 semanas (molde)</span></div>
+          <div><b>Chapa</b><span>1535 × 666 mm (1,022 m², -9,7%)</span></div>
+        </div>
+        <div class="pc"><div class="mais"><h4>A favor</h4><ul><li>O filme não encosta no papelão: acaba a marca de pressão na pilha</li><li>Ponta reforçada em plástico, a mais forte na queda</li><li>Tampões podem voltar e ser reusados</li></ul></div><div class="menos"><h4>Contra</h4><ul><li>O mais caro por caixa e com molde</li><li>Peça extra para estocar</li><li>Folga radial de só 2 mm com rolo Ø150: confirmar o diâmetro</li></ul></div></div>
+      </div>
+    </article>
+    <article class="ideia" id="i4">
+      <figure class="vista">
+        <img src="img/ideias/i4_capuz_a.jpg" alt="Ponta com o capuz encolhido: o filme segura as abas e mostra a faixa de lacre." loading="lazy">
+        <div class="abas" role="group" aria-label="Vistas"><button aria-pressed="true" data-src="img/ideias/i4_capuz_a.jpg" data-alt="Ponta com o capuz encolhido: o filme segura as abas e mostra a faixa de lacre.">Fechada</button><button aria-pressed="false" data-src="img/ideias/i4_capuz_b.jpg" data-alt="Antes de encolher: o capuz solto vestido na ponta.">Como funciona</button></div>
+        <figcaption>Ponta com o capuz encolhido: o filme segura as abas e mostra a faixa de lacre.</figcaption>
+        <a class="mini-faca" href="arquivos/ideias/ALL38-CX-I4-CAPUZ-R00-faca-1x1.pdf" title="Abrir a faca em PDF 1:1"><img src="img/ideias/ALL38-CX-I4-CAPUZ.svg" alt="Faca planificada da ideia Capuz termoencolhível" loading="lazy"></a>
+      </figure>
+      <div>
+        <span class="tag">I4</span>
+        <h3>Capuz termoencolhível</h3>
+        <p class="uma">Mantém a caixa e a faca de hoje. As abas fecham sem nada e cada ponta recebe um capuz de filme impresso que encolhe com ar quente e abraça a ponta.</p>
+        <div class="ficha">
+          <div><b>Como fecha</b><span>Fecha as abas, veste o capuz e passa o soprador térmico por 15 a 25 s.</span></div>
+          <div><b>Como abre</b><span>Puxa a aba do picote impresso no capuz. O filme rasga em volta e sai sem ferramenta.</span></div>
+          <div><b>Por que não abre</b><span>Filme encolhido não sai inteiro: tem que rasgar. A impressão Alltak no filme impede trocar por outro.</span></div>
+          <div><b>A mais por caixa</b><span>R$ 0,50 a 0,90 (2 capuzes de POF impresso)</span></div>
+          <div><b>Investimento</b><span>Soprador térmico: R$ 300 a 1.500 por posto (túnel: R$ 15 a 40 mil se o volume pedir).</span></div>
+          <div><b>Prazo</b><span>2 a 4 semanas (impressão do filme)</span></div>
+          <div><b>Chapa</b><span>1699 × 666 mm, igual à de hoje</span></div>
+        </div>
+        <div class="pc"><div class="mais"><h4>A favor</h4><ul><li>Veda a ponta contra umidade e poeira</li><li>Começa com a caixa atual</li><li>Abre com a mão pelo picote</li></ul></div><div class="menos"><h4>Contra</h4><ul><li>Calor na expedição: validar temperatura no rolo</li><li>Filme plástico a mais no descarte</li><li>Exige cuidado para encolher por igual</li></ul></div></div>
+      </div>
+    </article>
+    <article class="ideia" id="i5">
+      <figure class="vista">
+        <img src="img/ideias/i5_lacre_numerado_a.jpg" alt="Ponta fechada com os dois lacres numerados." loading="lazy">
+        <div class="abas" role="group" aria-label="Vistas"><button aria-pressed="true" data-src="img/ideias/i5_lacre_numerado_a.jpg" data-alt="Ponta fechada com os dois lacres numerados.">Fechada</button><button aria-pressed="false" data-src="img/ideias/i5_lacre_numerado_b.jpg" data-alt="De perto: número e código de barras de cada lacre, lidos na expedição e anotados no romaneio.">Como funciona</button></div>
+        <figcaption>Ponta fechada com os dois lacres numerados.</figcaption>
+        <a class="mini-faca" href="arquivos/ideias/ALL38-CX-I5-LACRE-NUMERADO-R00-faca-1x1.pdf" title="Abrir a faca em PDF 1:1"><img src="img/ideias/ALL38-CX-I5-LACRE-NUMERADO.svg" alt="Faca planificada da ideia Lacre numerado" loading="lazy"></a>
+      </figure>
+      <div>
+        <span class="tag">I5</span>
+        <h3>Lacre numerado</h3>
+        <p class="uma">As abas interna e externa passam a se sobrepor 41 mm no centro da ponta. Dois lacres âncora numerados atravessam as duas abas e entram no tubete do rolo.</p>
+        <div class="ficha">
+          <div><b>Como fecha</b><span>Abas de pó, aba interna (100) e externa (100). Empurra os dois lacres nos furos até o clique.</span></div>
+          <div><b>Como abre</b><span>Torce a bandeira do lacre: o pescoço quebra e a aba abre. Sem ferramenta.</span></div>
+          <div><b>Por que não abre</b><span>A seta do lacre abre por dentro e não volta. Cada número é único: se chegar rompido ou com outro número, o cliente recusa.</span></div>
+          <div><b>A mais por caixa</b><span>R$ 0,60 a 1,15 (4 lacres e papelão +2,1%)</span></div>
+          <div><b>Investimento</b><span>Faca nova (abas de 100 e furos de 8 mm). Leitor de código de barras opcional.</span></div>
+          <div><b>Prazo</b><span>3 a 5 semanas</span></div>
+          <div><b>Chapa</b><span>1735 × 666 mm (1,156 m², +2,1%)</span></div>
+        </div>
+        <div class="pc"><div class="mais"><h4>A favor</h4><ul><li>Rastreável: o número do lacre vai na nota ou no romaneio</li><li>Prova de violação mais forte de todas</li><li>O pino entra no tubete, longe do filme</li></ul></div><div class="menos"><h4>Contra</h4><ul><li>Insumo por caixa e um passo a mais de anotação</li><li>Lacre plástico no descarte</li><li>Furos precisam alinhar: conferir na amostra</li></ul></div></div>
+      </div>
+    </article>
+    <article class="ideia" id="i6">
+      <figure class="vista">
+        <img src="img/ideias/i6_tampa_articulada_a.jpg" alt="Fechada: diagonal de 37,7° nas cabeceiras, frente dupla e o zíper azul na aresta da tampa." loading="lazy">
+        <div class="abas" role="group" aria-label="Vistas"><button aria-pressed="true" data-src="img/ideias/i6_tampa_articulada_a.jpg" data-alt="Fechada: diagonal de 37,7° nas cabeceiras, frente dupla e o zíper azul na aresta da tampa.">Fechada</button><button aria-pressed="false" data-src="img/ideias/i6_tampa_articulada_b.jpg" data-alt="Aberta: o zíper foi arrancado, a tampa sobe na dobradiça e fica em pé sozinha; o rolo aparece no berço.">Como funciona</button></div>
+        <figcaption>Fechada: diagonal de 37,7° nas cabeceiras, frente dupla e o zíper azul na aresta da tampa.</figcaption>
+        <a class="mini-faca" href="arquivos/ideias/ALL38-CX-I6-TAMPA-ARTICULADA-R00-faca-1x1.pdf" title="Abrir a faca em PDF 1:1"><img src="img/ideias/ALL38-CX-I6-TAMPA-ARTICULADA.svg" alt="Faca planificada da ideia Tampa articulada (inspirada na Celebration Box)" loading="lazy"></a>
+      </figure>
+      <div>
+        <span class="tag">I6</span>
+        <h3>Tampa articulada (inspirada na Celebration Box)</h3>
+        <p class="uma">A Celebration Box, caixa de presente que a 75 LAB desenvolveu, esticada para 1,5 m. Corpo, dobradiça e tampa saem de uma folha só; a tampa abre pela diagonal das cabeceiras e o rolo entra deitado, por cima, num berço que o centra pelo tubete.</p>
+        <div class="ficha">
+          <div><b>Como fecha</b><span>Monta o corpo (frente dupla com 4 linguetas no fundo, cabeceiras e orelhas), põe os 2 berços, deita o rolo, baixa a tampa e enfia a aba de encaixe de 30 por dentro da frente dupla. 4 pontos de hot-melt seguram a aba.</span></div>
+          <div><b>Como abre</b><span>Puxa o zíper na aresta da frente da tampa. A tampa sobe na dobradiça de vinco duplo e fica aberta sozinha a 96°, como na Celebration.</span></div>
+          <div><b>Por que não abre</b><span>A aba fica presa por dentro da frente dupla, com fendas de trava e 4 pontos de hot-melt. Por fora não tem nada para puxar além do zíper, e o zíper rasgado não volta.</span></div>
+          <div><b>A mais por caixa</b><span>R$ 1,60 a 2,40 (papelão +43% contando o berço, e hot-melt)</span></div>
+          <div><b>Investimento</b><span>2 facas novas (caixa e berço) e uma pistola de hot-melt por posto (R$ 300 a 800).</span></div>
+          <div><b>Prazo</b><span>4 a 6 semanas</span></div>
+          <div><b>Chapa</b><span>Caixa 1869 × 820 mm (1,533 m², +35%) + berço 306 × 294 mm</span></div>
+        </div>
+        <div class="pc"><div class="mais"><h4>A favor</h4><ul><li>O rolo entra deitado, por cima: ninguém empurra 20 kg dentro de um tubo de 1,5 m</li><li>Abre como presente: tampa em pé e rolo à mostra no berço</li><li>Só papelão: sem grampo, sem lâmina e sem peça plástica</li></ul></div><div class="menos"><h4>Contra</h4><ul><li>A que mais gasta papelão entre as opções de faca (+43%)</li><li>Chega plana e pede montagem; hoje o tubo vem colado</li><li>Caixa 20 mm mais longa por causa do berço e traseira com dobradiça: validar paletização e pilha de 9 no BCT</li></ul></div></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band alt" id="comparar">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Para decidir</div>
+      <h2>As 8 linhas lado a lado: hoje e as 7 opções</h2>
+      <p>Notas de 1 a 5 (5 é melhor). Custo por caixa é estimativa a mais sobre a caixa de hoje, sem o grampo; confirmar com orçamento.</p>
+    </div>
+    <div class="scroll" style="margin-top:18px">
+      <table class="stack mat">
+        <thead><tr><th>Opção</th><th>Mão segura</th><th>Inviolável</th><th>Abre sem ferramenta</th><th>Rapidez na expedição</th><th>Protege o filme</th><th>A mais por caixa</th><th>Investimento</th><th>Prazo</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Opção"><b>Grampo (hoje)</b></td><td data-l="Mão segura"><span class="dots" aria-label="1 de 5">●<i>●●●●</i></span></td><td data-l="Inviolável"><span class="dots" aria-label="2 de 5">●●<i>●●●</i></span></td><td data-l="Abre sem ferramenta"><span class="dots" aria-label="1 de 5">●<i>●●●●</i></span></td><td data-l="Rapidez"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="Protege o filme"><span class="dots" aria-label="2 de 5">●●<i>●●●</i></span></td><td data-l="A mais por caixa" class="s">0</td><td data-l="Investimento">nenhum</td><td data-l="Prazo" class="s">já</td></tr>
+          <tr class="pick"><td data-l="Opção"><b>Trava Arpão</b></td><td data-l="Mão segura"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Inviolável"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="Abre sem ferramenta"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Rapidez"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="Protege o filme"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="A mais por caixa" class="s">R$ 0,70 a 1,00</td><td data-l="Investimento">faca nova</td><td data-l="Prazo" class="s">3 a 5 sem.</td></tr>
+          <tr><td data-l="Opção"><b>I1 Autoadesivo de fábrica</b></td><td data-l="Mão segura"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Inviolável"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="Abre sem ferramenta"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Rapidez"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Protege o filme"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="A mais por caixa" class="s">R$ 0,70 a 1,10</td><td data-l="Investimento">faca nova</td><td data-l="Prazo" class="s">4 a 6 sem.</td></tr>
+          <tr><td data-l="Opção"><b>I2 Fita gomada armada</b></td><td data-l="Mão segura"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Inviolável"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="Abre sem ferramenta"><span class="dots" aria-label="2 de 5">●●<i>●●●</i></span></td><td data-l="Rapidez"><span class="dots" aria-label="3 de 5">●●●<i>●●</i></span></td><td data-l="Protege o filme"><span class="dots" aria-label="3 de 5">●●●<i>●●</i></span></td><td data-l="A mais por caixa" class="s">R$ 0,55 a 0,85</td><td data-l="Investimento">dispensador</td><td data-l="Prazo" class="s">1 a 3 sem.</td></tr>
+          <tr><td data-l="Opção"><b>I3 Tampões de núcleo</b></td><td data-l="Mão segura"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Inviolável"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="Abre sem ferramenta"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Rapidez"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Protege o filme"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="A mais por caixa" class="s">R$ 3,00 a 5,50</td><td data-l="Investimento">molde</td><td data-l="Prazo" class="s">8 a 12 sem.</td></tr>
+          <tr><td data-l="Opção"><b>I4 Capuz termoencolhível</b></td><td data-l="Mão segura"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Inviolável"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="Abre sem ferramenta"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="Rapidez"><span class="dots" aria-label="2 de 5">●●<i>●●●</i></span></td><td data-l="Protege o filme"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="A mais por caixa" class="s">R$ 0,50 a 0,90</td><td data-l="Investimento">soprador</td><td data-l="Prazo" class="s">2 a 4 sem.</td></tr>
+          <tr><td data-l="Opção"><b>I5 Lacre numerado</b></td><td data-l="Mão segura"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Inviolável"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Abre sem ferramenta"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Rapidez"><span class="dots" aria-label="3 de 5">●●●<i>●●</i></span></td><td data-l="Protege o filme"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="A mais por caixa" class="s">R$ 0,60 a 1,15</td><td data-l="Investimento">faca nova</td><td data-l="Prazo" class="s">3 a 5 sem.</td></tr>
+          <tr><td data-l="Opção"><b>I6 Tampa articulada</b></td><td data-l="Mão segura"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Inviolável"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="Abre sem ferramenta"><span class="dots" aria-label="5 de 5">●●●●●<i></i></span></td><td data-l="Rapidez"><span class="dots" aria-label="3 de 5">●●●<i>●●</i></span></td><td data-l="Protege o filme"><span class="dots" aria-label="4 de 5">●●●●<i>●</i></span></td><td data-l="A mais por caixa" class="s">R$ 1,60 a 2,40</td><td data-l="Investimento">2 facas + hot-melt</td><td data-l="Prazo" class="s">4 a 6 sem.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="reco">
+      <div><strong>AGORA</strong><h3>Fita gomada armada</h3><p>Tira o grampo em dias, com a caixa de hoje e a faca de hoje. Fita impressa com a marca vira lacre. Serve de ponte enquanto a caixa nova é testada.</p></div>
+      <div><strong>TESTE DE AMOSTRAS</strong><h3>Trava Arpão × Autoadesivo × Lacre numerado</h3><p>As três trocam só a faca. Cortar amostras em plotter e medir: tempo por ponta, tentativa de violação, queda e abertura pelo cliente. Fica a que passar com menos custo.</p></div>
+      <div><strong>SE O FILME MARCAR NA PILHA</strong><h3>Tampões de núcleo</h3><p>Suspende o rolo pelo tubete com eixo plástico. Custa mais e pede molde, mas acaba com marca de pressão no vinil e os tampões podem voltar.</p></div>
+      <div><strong>SE A IDEIA É CAIXA DE MARCA</strong><h3>Tampa articulada</h3><p>Só papelão, abre como presente e o rolo entra deitado por cima, sem empurrar 20 kg no tubo. Gasta mais papelão e pede montagem; vale se a Alltak quiser a caixa como experiência de abertura.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap grid2">
+    <div>
+      <div class="kicker">Antes de rodar o lote</div>
+      <h2>Plano de validação</h2>
+      <ol class="plan">
+        <li>Amostras cortadas em plotter de mesa no papelão real, com os DXF desta página.</li>
+        <li>Fechamento com 3 pessoas da expedição: meta de até 15 s por ponta.</li>
+        <li>Violação: tentar abrir sem o zíper ou sem romper o lacre, com a mão e com régua. Tem que rasgar antes de soltar.</li>
+        <li>Queda ISTA 2A com o rolo real, incluindo queda de ponta.</li>
+        <li>Compressão (BCT) com rolo para confirmar a pilha de 9.</li>
+        <li>Abertura pelo cliente: tempo até tirar o rolo e se rasga limpo.</li>
+      </ol>
+    </div>
+    <div>
+      <div class="kicker">Confirmar com fornecedores</div>
+      <h2>Pendências</h2>
+      <ul>
+        <li>Espessura real e tipo de onda do papelão (as contas usam BC, 5 mm).</li>
+        <li>Diâmetro externo do rolo de 20 kg e diâmetro interno do tubete.</li>
+        <li>Zíper em parede dupla (ou fita de rasgo aplicada na onduladeira).</li>
+        <li>Junta de fábrica colada na coladeira, por escrito.</li>
+        <li>Orçamentos: faca de aço, metro quadrado, fita gomada impressa, capuz impresso, lacres numerados e molde do tampão.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="arquivos">
+  <div class="wrap">
+    <h2>Arquivos</h2>
+    <div class="files">
+      <a href="arquivos/ALL38-CX-TRAVA-ARPAO-R00-faca.dxf">Trava Arpão · faca DXF 1:1<small>R2018, mm · camadas CORTE, VINCO_DOBRA, PICOTE_ZIPER, COTAS</small></a>
+      <a href="arquivos/ALL38-CX-TRAVA-ARPAO-R00-faca-1x1.pdf">Trava Arpão · faca PDF 1:1<small>1955 × 666 mm com cotas</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I1-AUTOADESIVO-R00-faca.dxf">I1 Autoadesivo de fábrica · DXF<small>faca 1:1, mm</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I1-AUTOADESIVO-R00-faca-1x1.pdf">I1 Autoadesivo de fábrica · PDF<small>faca 1:1 com cotas</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I2-FITA-GOMADA-R00-faca.dxf">I2 Fita gomada armada personalizada · DXF<small>faca 1:1, mm</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I2-FITA-GOMADA-R00-faca-1x1.pdf">I2 Fita gomada armada personalizada · PDF<small>faca 1:1 com cotas</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I3-TAMPOES-R00-faca.dxf">I3 Tampões de núcleo · DXF<small>faca 1:1, mm</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I3-TAMPOES-R00-faca-1x1.pdf">I3 Tampões de núcleo · PDF<small>faca 1:1 com cotas</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I4-CAPUZ-R00-faca.dxf">I4 Capuz termoencolhível · DXF<small>faca 1:1, mm</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I4-CAPUZ-R00-faca-1x1.pdf">I4 Capuz termoencolhível · PDF<small>faca 1:1 com cotas</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I5-LACRE-NUMERADO-R00-faca.dxf">I5 Lacre numerado · DXF<small>faca 1:1, mm</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I5-LACRE-NUMERADO-R00-faca-1x1.pdf">I5 Lacre numerado · PDF<small>faca 1:1 com cotas</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I6-TAMPA-ARTICULADA-R00-faca.dxf">I6 Tampa articulada (inspirada na Celebration Box) · DXF<small>faca 1:1, mm</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I6-TAMPA-ARTICULADA-R00-faca-1x1.pdf">I6 Tampa articulada (inspirada na Celebration Box) · PDF<small>faca 1:1 com cotas</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I6-BERCO-R00-faca.dxf">I6 berço · DXF<small>faca 1:1, mm</small></a>
+      <a href="arquivos/ideias/ALL38-CX-I6-BERCO-R00-faca-1x1.pdf">I6 berço · PDF<small>faca 1:1 com cotas</small></a>
+    </div>
+    <footer style="margin-top:28px">75 LAB · Projeto ALL38 | 2026 | CAIXA · Revisão R00, 02/12/2026 · Renders gerados do mesmo arquivo das facas. Custos são estimativa até o orçamento dos fornecedores. Versão 20261202170659.</footer>
+  </div>
+</section>
+
+<script>
+// barra de arrastar: troca quadros pré-carregados
+document.querySelectorAll('.scrub').forEach(el => {
+  const n = +el.dataset.n, pasta = el.dataset.pasta;
+  const etapas = JSON.parse(el.dataset.etapas);
+  const img = el.querySelector('.tela img'), rot = el.querySelector('.etapa'), carga = el.querySelector('.carga');
+  const r = el.querySelector('input'), play = el.querySelector('.play'), fim = el.querySelector('.fim'), marcas = el.querySelector('.marcas');
+  r.max = n - 1;
+  const url = i => `${pasta}/${String(i + 1).padStart(3, '0')}.jpg`;
+  const cache = [];
+  let prontos = 0;
+  const pre = i => { if (cache[i]) return; const im = new Image(); im.decoding = 'async'; im.onload = () => { prontos++; carga.textContent = prontos < n ? `carregando ${Math.round(100 * prontos / n)}%` : ''; }; im.src = url(i); cache[i] = im; };
+  const etapaDe = f => { let k = 0; etapas.forEach((e, i) => { if (f >= e[0]) k = i; }); return k; };
+  etapas.forEach((e, i) => { const s = document.createElement('span'); s.textContent = e[1].replace(/^\d+ · /, ''); s.onclick = () => { parar(); mostra(Math.round(e[0] * (n - 1)) + 1); }; marcas.appendChild(s); });
+  const mostra = i => {
+    i = Math.max(0, Math.min(n - 1, i)); r.value = i; img.src = url(i);
+    const k = etapaDe(i / (n - 1)), e = etapas[k];
+    rot.innerHTML = `${e[1]}<small>${e[2]}</small>`;
+    marcas.querySelectorAll('span').forEach((s, j) => s.classList.toggle('on', j === k));
+  };
+  let timer = null;
+  const parar = () => { clearInterval(timer); timer = null; play.textContent = '▶'; };
+  play.onclick = () => {
+    if (timer) return parar();
+    if (+r.value >= n - 1) mostra(0);
+    play.textContent = '❚❚';
+    timer = setInterval(() => { const v = +r.value + 1; if (v >= n) return parar(); mostra(v); }, 100);
+  };
+  fim.onclick = () => { parar(); mostra(n - 1); };
+  r.addEventListener('input', () => { parar(); mostra(+r.value); });
+  mostra(0);
+  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { for (let i = 0; i < n; i++) pre(i); io.disconnect(); } }, {rootMargin: '600px'});
+  io.observe(el);
+});
+// vistas das ideias: alterna imagens
+document.querySelectorAll('.vista').forEach(v => {
+  const img = v.querySelector('img'), cap = v.querySelector('figcaption');
+  v.querySelectorAll('.abas button').forEach(b => b.addEventListener('click', () => {
+    v.querySelectorAll('.abas button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    img.src = b.dataset.src; img.alt = b.dataset.alt; cap.textContent = b.dataset.alt;
+  }));
+});
+</script>
+</body>
+</html>
